@@ -16,3 +16,7 @@ text here too
 3
 
 ## PLN chart
+
+| Areas to develop | Long-term goals | Short-term goals | Strategies | Steps | Resources |
+| :--------------- | :-------------- | :--------------- | :--------- | :---- | :-------- |
+| **text here**  | goal here | short goal | strageties | steps | resources |
